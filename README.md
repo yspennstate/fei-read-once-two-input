@@ -6,6 +6,9 @@ For every read-once formula f over gates of fan-in two, with negations, on indep
 H(f) <= 6.4573 I(f). Finite truncations of Hod's construction show that no constant below 6.4547837 is possible for
 this class.
 
+Related work: M. J. González, P. MacManus and M. C. Pereyra, *Further evidence towards the Fourier
+Entropy-Influence conjecture*, arXiv:2606.00246 (2026).
+
 - `paper/main.tex`, `paper/main.pdf`: the paper.
 - `verify/`: the certificate `cert_vi_h24k40.npz` and the programs that check it.
 - `logs/`: the output of one run of those programs.
