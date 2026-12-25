@@ -1,5 +1,7 @@
 # The Fourier entropy-influence constant of read-once formulas over two-input gates
 
+Zenodo: [doi:10.5281/zenodo.24465312](https://doi.org/10.5281/zenodo.24465312) (all versions).
+
 Yitzchak Shmalo
 
 For every read-once formula f over gates of fan-in two, with negations, on independent uniform bits,
